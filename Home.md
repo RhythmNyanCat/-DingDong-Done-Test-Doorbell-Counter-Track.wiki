@@ -6,7 +6,7 @@ Let’s move on to how it’s working. The Smart Doorbell system is designed to 
 
 ### Main components involved:
 
-**●Microcontroller **(like Arduino): Acts as the brain that processes everything. Without this, The whole system won't work. No brain = no counting, no display, no time record. Completely dead.
+**●Microcontroller** (like Arduino): Acts as the brain that processes everything. Without this, The whole system won't work. No brain = no counting, no display, no time record. Completely dead.
 
 **●Button:** This is the doorbell that people press.
 
