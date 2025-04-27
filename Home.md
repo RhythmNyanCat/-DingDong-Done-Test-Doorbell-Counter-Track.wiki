@@ -1,8 +1,9 @@
 Hello Technocratz! We proudly present the Smart Doorbell with LCD Counter and Click History.
 
-	The Smart Doorbell with LCD Counter and Click History is an innovative solution aimed at enhancing the functionality of traditional doorbells. With the integration of an LCD counter and click history feature, this doorbell not only serves as a communication tool but also provides valuable insights into its usage. The doorbell tracks the number of times it is pressed throughout the day, logs the date and time of each click, and displays this information on an LCD screen. This helps users keep track of visits, improves home security by offering a record of interactions, and adds a modern technological touch to home entry systems.
+The Smart Doorbell with LCD Counter and Click History is an innovative solution aimed at enhancing the functionality of traditional doorbells. With the integration of an LCD counter and click history feature, this doorbell not only serves as a communication tool but also provides valuable insights into its usage. The doorbell tracks the number of times it is pressed throughout the day, logs the date and time of each click, and displays this information on an LCD screen. This helps users keep track of visits, improves home security by offering a record of interactions, and adds a modern technological touch to home entry systems.
 
 Let’s move on to how it’s working. The Smart Doorbell system is designed to detect, record, display, and store information every time someone presses the doorbell.
+
 Main components involved:
 ●Microcontroller (like Arduino): Acts as the brain that processes everything. Without this, The whole system won't work. No brain = no counting, no display, no time record. Completely dead.
 
